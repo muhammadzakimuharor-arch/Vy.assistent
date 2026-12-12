@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment & Secret Credentials (WAJIB TIDAK DI-PUSH)
+.env
+.env.*
+!.env.example
+service-account.json
+json2.json
+client_secret*.json
+
+# Legacy local WhatsApp/memory files (sudah migrasi ke Supabase)
+auth_info_baileys/
+chat_history.json
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
